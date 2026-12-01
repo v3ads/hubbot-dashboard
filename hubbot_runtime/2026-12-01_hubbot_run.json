@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-01T09:03:31-05:00",
-  "run_completed_at_et": "2026-12-01T09:05:35-05:00",
+  "run_completed_at_et": "2026-12-01T09:26:19-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 153 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-01",
@@ -34,7 +34,8 @@
   "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [
-    "Send Gary Anderson's welcome DM once the Hub Bot browser session is signed in again"
+    "Hub Bot browser session is signed out; sign in and send Gary Anderson's pre-composed welcome DM (connector/2026-12-01_welcome_dms/1207_Gary_Anderson.txt) once",
+    "Drive archive of 2026-12-01 AI-news image to grokimage pending owner approval"
   ],
   "member_review_dualrun": {
     "status": "dual_run_ended",
@@ -66,7 +67,7 @@
     "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
+  "discussion_review_summary": "0 member threads needing attention in the 36h window (connector headless check), quiet day. Comments last 7 days: 2. 1 new member (Gary Anderson, joined 2026-11-30 2:38 PM ET): public welcome post https://community.hubactually.com/c20b9a26-28d2-4ad8-806c-a68bbc0ac1f3; welcome DM blocked (Hub Bot browser signed out). 153 members legacy; connector members tool returns 0. Overview: 24 active members last 7 days, 0 pending requests, 0 banned. AI-news published with generate_image cover. Not Saturday: no digest.",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
