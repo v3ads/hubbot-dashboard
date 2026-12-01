@@ -1,14 +1,13 @@
 # HubBot Run — 2026-12-01
 
-- **Started:** 2026-12-01T09:02:17-05:00
-- **Completed:** 2026-12-01T09:02:26-05:00
+- **Started:** 2026-12-01T09:03:31-05:00
+- **Completed:** 2026-12-01T09:03:40-05:00
 - **Status:** in_progress
 
 ## Community Access
-- OK — 153 members total, 1 genuinely new, 0 already-welcomed (skipped) since 2026-11-30
+- OK — 153 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-01
 
-## New Members (1)
-- Gary Anderson
+## New Members (0)
 
 ## Welcomes Posted (0)
 
