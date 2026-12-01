@@ -1,7 +1,7 @@
 # HubBot Run — 2026-12-01
 
 - **Started:** 2026-12-01T09:03:31-05:00
-- **Completed:** 2026-12-01T09:05:35-05:00
+- **Completed:** 2026-12-01T09:26:19-05:00
 - **Status:** complete
 
 ## Community Access
@@ -38,4 +38,5 @@
 ## Flagged Items (0)
 
 ## Recommended Next Actions
-- Send Gary Anderson's welcome DM once the Hub Bot browser session is signed in again
+- Hub Bot browser session is signed out; sign in and send Gary Anderson's pre-composed welcome DM (connector/2026-12-01_welcome_dms/1207_Gary_Anderson.txt) once
+- Drive archive of 2026-12-01 AI-news image to grokimage pending owner approval
