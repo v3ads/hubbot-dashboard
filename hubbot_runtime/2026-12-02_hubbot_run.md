@@ -1,8 +1,8 @@
 # HubBot Run — 2026-12-02
 
 - **Started:** 2026-12-02T09:08:57-05:00
-- **Completed:** 2026-12-02T09:09:04-05:00
-- **Status:** in_progress
+- **Completed:** 2026-12-02T09:10:27-05:00
+- **Status:** complete
 
 ## Community Access
 - OK — 153 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-02
@@ -12,18 +12,19 @@
 ## Welcomes Posted (0)
 
 ## AI-news Post
-- **Title:** None
-- **Status:** pending
-- **URL:** None
-- **Source:** None
-- **Image concept:** None
-- **Image status:** pending
+- **Title:** Notion Notetaker turns your meetings into tasks, docs and plans inside Notion
+- **Status:** published
+- **URL:** https://community.hubactually.com/acf1bb49-4260-4220-b4d7-49b99be70cc5
+- **Source:** https://www.notion.com/releases/2026-12-01
+- **Image concept:** Story-specific GenerateImage scene: a business owner on a laptop video call in a sunlit home office while glowing soundwaves flow from the call into a floating translucent notebook that turns them into task cards, a checklist and a calendar tile on a team board. Teal, amber, off-white and charcoal; no text or logos.
+- **Image status:** uploaded
 
 ## Pre-publish Checks
-- image_generated: pending
-- image_attached: pending
-- clickable_link: pending
-- channel_and_author: pending
+- image_generated: pass
+- image_attached: pass
+- clickable_link: pass
+- channel_and_author: pass
+- post_publish_verified_headless: pass
 
 ## Owner Alert
 - **Status:** not_required
@@ -36,3 +37,4 @@
 ## Flagged Items (0)
 
 ## Recommended Next Actions
+- Gary Anderson's welcome DM (carried over from 2026-12-01) still pending the HubBot browser sign-in
