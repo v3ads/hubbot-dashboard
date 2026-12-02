@@ -1,7 +1,7 @@
 # HubBot Run — 2026-12-02
 
 - **Started:** 2026-12-02T09:08:57-05:00
-- **Completed:** 2026-12-02T09:10:27-05:00
+- **Completed:** 2026-12-02T09:30:56-05:00
 - **Status:** complete
 
 ## Community Access
@@ -37,4 +37,5 @@
 ## Flagged Items (0)
 
 ## Recommended Next Actions
-- Gary Anderson's welcome DM (carried over from 2026-12-01) still pending the HubBot browser sign-in
+- Gary Anderson's welcome DM (carried over from 2026-12-01) still pending: Hub Bot browser sign-in needs the owner's secure form
+- Drive archive of 2026-12-02 AI-news image (2026-12-02_notion-notetaker.jpg) to grokimage pending owner approval (approval card expired)
