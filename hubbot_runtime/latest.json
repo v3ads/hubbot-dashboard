@@ -1,15 +1,13 @@
 {
-  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-01_hubbot_run.json",
-  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-01_hubbot_run.json",
-  "run_completed_at_et": "2026-12-01T09:26:19-05:00",
-  "status": "complete",
+  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-02_hubbot_run.json",
+  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-02_hubbot_run.json",
+  "run_completed_at_et": "2026-12-02T09:08:30-05:00",
+  "status": "in_progress",
   "new_members_found": [],
-  "welcomes_posted": [
-    "Gary Anderson"
-  ],
-  "ai_news_post_url": "https://community.hubactually.com/b8e2033e-234c-405d-8097-ec80636abfb6",
-  "ai_news_publish_status": "published",
+  "welcomes_posted": [],
+  "ai_news_post_url": null,
+  "ai_news_publish_status": "pending",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "completed_via_repo_fallback",
+  "dashboard_update_status": "pending",
   "owner_alert_status": "not_required"
 }
