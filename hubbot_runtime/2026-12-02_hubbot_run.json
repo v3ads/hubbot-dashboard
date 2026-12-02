@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-02T09:08:57-05:00",
-  "run_completed_at_et": "2026-12-02T09:10:27-05:00",
+  "run_completed_at_et": "2026-12-02T09:30:56-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 153 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-02",
@@ -28,7 +28,8 @@
   "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [
-    "Gary Anderson's welcome DM (carried over from 2026-12-01) still pending the HubBot browser sign-in"
+    "Gary Anderson's welcome DM (carried over from 2026-12-01) still pending: Hub Bot browser sign-in needs the owner's secure form",
+    "Drive archive of 2026-12-02 AI-news image (2026-12-02_notion-notetaker.jpg) to grokimage pending owner approval (approval card expired)"
   ],
   "member_review_dualrun": {
     "status": "dual_run_ended",
@@ -60,7 +61,7 @@
     "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 1 member thread(s) in last 36h, 1 needing attention — verdict: open_browser_review",
+  "discussion_review_summary": "No new members today (153 legacy; connector members tool returns 0). 1 thread in the 36h window flagged by the headless check: our own 2026-12-01 welcome post for Gary Anderson (0 comments), no reply needed. Comments last 7 days: 2; 0 in the last 2 days. Overview: 24 active members last 7 days, 0 pending requests, 0 banned. AI-news published with generate_image cover (Notion Notetaker). Not Saturday: no digest.",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
