@@ -1,7 +1,7 @@
 # HubBot Run — 2026-12-03
 
 - **Started:** 2026-12-03T09:02:15-05:00
-- **Completed:** 2026-12-03T09:03:26-05:00
+- **Completed:** 2026-12-03T09:04:19-05:00
 - **Status:** complete
 
 ## Community Access
@@ -37,4 +37,4 @@
 ## Flagged Items (0)
 
 ## Recommended Next Actions
-- Gary Anderson's welcome DM (carried over from 2026-12-01) still pending the HubBot browser sign-in
+- Gary Anderson's welcome DM (carried over from 2026-12-01) still pending: Hub Bot browser sign-in needs the owner's secure form
