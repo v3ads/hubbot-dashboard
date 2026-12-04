@@ -1,13 +1,13 @@
 {
-  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-03_hubbot_run.json",
-  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-03_hubbot_run.json",
-  "run_completed_at_et": "2026-12-03T09:04:19-05:00",
-  "status": "complete",
+  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-04_hubbot_run.json",
+  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-04_hubbot_run.json",
+  "run_completed_at_et": "2026-12-04T09:07:57-05:00",
+  "status": "in_progress",
   "new_members_found": [],
   "welcomes_posted": [],
-  "ai_news_post_url": "https://community.hubactually.com/ff110448-da24-416e-868d-a881c9b0be3a",
-  "ai_news_publish_status": "published",
+  "ai_news_post_url": null,
+  "ai_news_publish_status": "pending",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "completed_via_repo_fallback",
+  "dashboard_update_status": "pending",
   "owner_alert_status": "not_required"
 }
