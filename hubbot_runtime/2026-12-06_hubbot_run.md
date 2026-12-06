@@ -1,7 +1,7 @@
 # HubBot Run — 2026-12-06
 
 - **Started:** 2026-12-06T09:03:29-05:00
-- **Completed:** 2026-12-06T09:04:47-05:00
+- **Completed:** 2026-12-06T09:05:29-05:00
 - **Status:** complete
 
 ## Community Access
@@ -35,6 +35,6 @@
 ## Blockers (0)
 
 ## Flagged Items (1)
-- {'item': "Member post 'Make a wish. We build the launch.' (authorId 91, 5 Dec) promotes the member's own product LaunchGeny", 'url': 'https://community.hubactually.com/16994cfe-57c1-47d4-aae2-3e94126468b9', 'action': 'flag only; no action taken'}
+- Member post 'Make a wish. We build the launch.' (authorId 91, 5 Dec 2:27 PM ET, 0 comments) promotes the member's own product LaunchGeny: https://community.hubactually.com/16994cfe-57c1-47d4-aae2-3e94126468b9 (flag only, no action)
 
 ## Recommended Next Actions
