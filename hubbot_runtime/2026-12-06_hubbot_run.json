@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-06T09:03:29-05:00",
-  "run_completed_at_et": "2026-12-06T09:04:47-05:00",
+  "run_completed_at_et": "2026-12-06T09:05:29-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 153 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-06",
@@ -11,9 +11,7 @@
   "comments_added": [],
   "flagged_items": [
     {
-      "item": "Member post 'Make a wish. We build the launch.' (authorId 91, 5 Dec) promotes the member's own product LaunchGeny",
-      "url": "https://community.hubactually.com/16994cfe-57c1-47d4-aae2-3e94126468b9",
-      "action": "flag only; no action taken"
+      "summary": "Member post 'Make a wish. We build the launch.' (authorId 91, 5 Dec 2:27 PM ET, 0 comments) promotes the member's own product LaunchGeny: https://community.hubactually.com/16994cfe-57c1-47d4-aae2-3e94126468b9 (flag only, no action)"
     }
   ],
   "ai_news_title": "ChatGPT dots are now on the Plus plan: a proactive assistant that takes on ongoing tasks for you",
@@ -64,7 +62,7 @@
     "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 1 member thread(s) in last 36h, 1 needing attention — verdict: open_browser_review",
+  "discussion_review_summary": "No new members today (153 legacy; connector members tool returns 0). Discussion check: 1 member thread in the 36h window (LaunchGeny promo by authorId 91, flagged only), 0 comments last 2 days. Overview: 23 active members last 7 days, 9 posts and 1 comment last 7 days, 0 pending requests, 0 banned. AI-news published with generate_image cover (ChatGPT dots on Plus). Drive grokimage archive done: 2026-12-06_chatgpt-dots-plus.jpg. Not Saturday: no digest.",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
