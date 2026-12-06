@@ -2,29 +2,36 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-06T09:03:29-05:00",
-  "run_completed_at_et": "2026-12-06T09:03:32-05:00",
+  "run_completed_at_et": "2026-12-06T09:04:47-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 153 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-06",
   "new_members_found": [],
   "welcomes_posted": [],
   "comments_added": [],
-  "flagged_items": [],
-  "ai_news_title": null,
-  "ai_news_source_url": null,
-  "ai_news_post_url": null,
-  "ai_news_publish_status": "pending",
-  "image_concept": null,
-  "image_status": "pending",
+  "flagged_items": [
+    {
+      "item": "Member post 'Make a wish. We build the launch.' (authorId 91, 5 Dec) promotes the member's own product LaunchGeny",
+      "url": "https://community.hubactually.com/16994cfe-57c1-47d4-aae2-3e94126468b9",
+      "action": "flag only; no action taken"
+    }
+  ],
+  "ai_news_title": "ChatGPT dots are now on the Plus plan: a proactive assistant that takes on ongoing tasks for you",
+  "ai_news_source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+  "ai_news_post_url": "https://community.hubactually.com/0fbf492f-daf5-45f3-8d0d-dd8587aeb696",
+  "ai_news_publish_status": "published",
+  "image_concept": "Story-specific GenerateImage scene: a small-business owner in a sunny home office with coffee, watching a glowing orb-shaped assistant beside her laptop handle orbiting task cards (calendar, email, shopping cart awaiting a green approval check). Teal, coral, cream and gold; no text or logos.",
+  "image_status": "uploaded",
   "pre_publish_checks": {
-    "image_generated": "pending",
-    "image_attached": "pending",
-    "clickable_link": "pending",
-    "channel_and_author": "pending"
+    "image_generated": "pass",
+    "image_attached": "pass",
+    "clickable_link": "pass",
+    "channel_and_author": "pass",
+    "post_publish_verified_headless": "pass"
   },
   "owner_alert_status": "not_required",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "pending",
+  "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [],
   "member_review_dualrun": {
@@ -58,5 +65,11 @@
   },
   "already_welcomed": [],
   "discussion_review_summary": "Headless check: 1 member thread(s) in last 36h, 1 needing attention — verdict: open_browser_review",
-  "status": "in_progress"
+  "status": "complete",
+  "image_verified_on_live_post": true,
+  "image_source": "generate_image",
+  "image_path": "/workspace/hubbot_runtime/images/2026-12-06_ai_news_chatgpt_dots_plus.jpg",
+  "image_sha256": "498669d66383e104326759584faf22f307c7bcc617b6a389be44e0275686ea7e",
+  "image_distinct_check": "pass",
+  "owner_alert_required": false
 }
