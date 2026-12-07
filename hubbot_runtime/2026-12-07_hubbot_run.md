@@ -1,7 +1,7 @@
 # HubBot Run — 2026-12-07
 
 - **Started:** 2026-12-07T09:06:16-05:00
-- **Completed:** 2026-12-07T09:07:37-05:00
+- **Completed:** 2026-12-07T09:08:18-05:00
 - **Status:** complete
 
 ## Community Access
@@ -35,7 +35,7 @@
 ## Blockers (0)
 
 ## Flagged Items (1)
-- {'item': "New member 'Sadia' (id 124475, joined 6 Dec 8:44 PM ET, refreshyoursite.com email) may be a second account of Sadia Drame (id 1075, already welcomed Oct/Aug). Welcome held to avoid a duplicate welcome; needs Ayman's call.", 'url': '', 'action': 'welcome held; no action taken'}
+- New member 'Sadia' (id 124475, joined 6 Dec 8:44 PM ET, refreshyoursite.com email) may be a second account of Sadia Drame (id 1075, already welcomed). Welcome DM + post held pending Ayman's call.
 
 ## Recommended Next Actions
-- Confirm whether member 124475 'Sadia' is a new person (then welcome DM + post) or Sadia Drame's second account (no welcome).
+- Confirm whether member 124475 'Sadia' is a new person (welcome) or Sadia Drame's second account (no welcome).
