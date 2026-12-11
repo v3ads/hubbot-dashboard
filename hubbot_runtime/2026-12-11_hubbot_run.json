@@ -2,12 +2,18 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-11T09:08:03-05:00",
-  "run_completed_at_et": "2026-12-11T09:12:43-05:00",
+  "run_completed_at_et": "2026-12-11T09:13:18-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 154 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-11",
   "new_members_found": [],
-  "welcomes_posted": [],
+  "welcomes_posted": [
+    {
+      "member_id": "20979",
+      "name": "Tony Y",
+      "status": "welcomed_dm+post"
+    }
+  ],
   "comments_added": [],
   "flagged_items": [],
   "ai_news_title": "Claude Duet is out of preview: a proactive AI assistant that picks up tasks from your email and calendar",
@@ -58,7 +64,7 @@
     "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
+  "discussion_review_summary": "154 members legacy (connector members tool returns 0). 1 genuinely new: Tony Y (20979), welcomed by browser DM and public welcome post https://community.hubactually.com/1e378cd2-fada-4ba3-9962-42eab9b30c1f. Discussion check: 0 member threads in 36h window, quiet. Overview: 15 active members last 7 days, 9 posts and 1 comment last 7 days, 0 pending, 0 banned. AI-news published with generate_image cover (Claude Duet), archived to Drive grokimage as 2026-12-11_claude-duet.jpg. Not Saturday: no digest.",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
