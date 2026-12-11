@@ -1,14 +1,13 @@
 # HubBot Run — 2026-12-11
 
-- **Started:** 2026-12-11T09:07:27-05:00
-- **Completed:** 2026-12-11T09:07:31-05:00
+- **Started:** 2026-12-11T09:08:03-05:00
+- **Completed:** 2026-12-11T09:08:08-05:00
 - **Status:** in_progress
 
 ## Community Access
-- OK — 154 members total, 1 genuinely new, 0 already-welcomed (skipped) since 2026-12-10
+- OK — 154 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-11
 
-## New Members (1)
-- Tony Y
+## New Members (0)
 
 ## Welcomes Posted (0)
 
