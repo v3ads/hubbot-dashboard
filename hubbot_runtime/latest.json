@@ -1,10 +1,12 @@
 {
   "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-11_hubbot_run.json",
   "run_file": "/workspace/hubbot_runtime/ledger/2026-12-11_hubbot_run.json",
-  "run_completed_at_et": "2026-12-11T09:12:43-05:00",
+  "run_completed_at_et": "2026-12-11T09:13:18-05:00",
   "status": "complete",
   "new_members_found": [],
-  "welcomes_posted": [],
+  "welcomes_posted": [
+    "Tony Y"
+  ],
   "ai_news_post_url": "https://community.hubactually.com/31dc584d-bab7-497b-ae99-9439b5a298a7",
   "ai_news_publish_status": "published",
   "saturday_digest_status": "not_saturday",
