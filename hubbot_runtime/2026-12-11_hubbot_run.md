@@ -1,8 +1,8 @@
 # HubBot Run — 2026-12-11
 
 - **Started:** 2026-12-11T09:08:03-05:00
-- **Completed:** 2026-12-11T09:08:08-05:00
-- **Status:** in_progress
+- **Completed:** 2026-12-11T09:12:43-05:00
+- **Status:** complete
 
 ## Community Access
 - OK — 154 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-11
@@ -12,18 +12,19 @@
 ## Welcomes Posted (0)
 
 ## AI-news Post
-- **Title:** None
-- **Status:** pending
-- **URL:** None
-- **Source:** None
-- **Image concept:** None
-- **Image status:** pending
+- **Title:** Claude Duet is out of preview: a proactive AI assistant that picks up tasks from your email and calendar
+- **Status:** published
+- **URL:** https://community.hubactually.com/31dc584d-bab7-497b-ae99-9439b5a298a7
+- **Source:** https://claude.com/changelog/claude-duet-out-of-research-preview
+- **Image concept:** Story-specific GenerateImage scene: a small-business owner sipping coffee in a sunlit home office while a translucent glowing assistant figure sorts floating envelopes, a calendar and task cards into completed stacks, one card paused with a raised-hand approval checkpoint; coral, sand, teal and cream palette. No text or logos.
+- **Image status:** uploaded
 
 ## Pre-publish Checks
-- image_generated: pending
-- image_attached: pending
-- clickable_link: pending
-- channel_and_author: pending
+- image_generated: pass
+- image_attached: pass
+- clickable_link: pass
+- channel_and_author: pass
+- post_publish_verified_headless: pass
 
 ## Owner Alert
 - **Status:** not_required
