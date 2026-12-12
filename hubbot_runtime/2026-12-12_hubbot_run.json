@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-12T09:04:29-05:00",
-  "run_completed_at_et": "2026-12-12T09:05:55-05:00",
+  "run_completed_at_et": "2026-12-12T09:07:22-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 154 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-12",
@@ -24,7 +24,7 @@
     "post_publish_verified_headless": "pass"
   },
   "owner_alert_status": "not_required",
-  "saturday_digest_status": "pending",
+  "saturday_digest_status": "scheduled",
   "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [],
@@ -58,12 +58,17 @@
     "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 2 member thread(s) in last 36h, 2 needing attention — verdict: open_browser_review",
+  "discussion_review_summary": "154 members legacy (connector members tool returns 0). 0 genuinely new; no welcomes. Discussion check: 2 threads in 36h window, both by Ayman (GenLocalSite chatbot-gap post, Tony Y welcome post), 0 comments; nothing for Hub Ops to act on. Overview: 17 active members last 7 days, 12 posts and 1 comment last 7 days, 0 pending, 0 banned. AI-news published with generate_image cover (GPT-6.3 Astra) https://community.hubactually.com/f0e5ad41-bdf3-4812-925f-aceff438c909, archived to Drive grokimage as 2026-12-12_gpt-6-3-astra.jpg. Saturday digest scheduled via GetResponse ZUWTE from ayman@hubactually.com for 10:00 AM ET (message VFQC1K), join CTA pointing to the top of the community, mini course reminder included.",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
   "image_path": "/workspace/hubbot_runtime/images/2026-12-12_ai_news_gpt63_astra.jpg",
   "image_sha256": "b561613fe5ee01cfa78cf46aaa70a1081603a4171002b3219fbfc17f69ce8b87",
   "image_distinct_check": "pass",
-  "owner_alert_required": false
+  "owner_alert_required": false,
+  "saturday_digest_reason": "Weekly digest scheduled through GetResponse",
+  "saturday_digest_scheduled_for_et": "2026-12-12T10:00:00-05:00",
+  "evidence": {
+    "saturday_digest_result_path": "/workspace/hubbot_runtime/ledger/20261212T090638-0500_weekly_digest_result.json"
+  }
 }
