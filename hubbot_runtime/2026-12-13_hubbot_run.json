@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-13T09:00:51-05:00",
-  "run_completed_at_et": "2026-12-13T09:02:31-05:00",
+  "run_completed_at_et": "2026-12-13T09:03:06-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 155 members total, 1 genuinely new, 0 already-welcomed (skipped) since 2026-12-12",
@@ -49,7 +49,7 @@
     "action": "agent: call genesis_community_overview {communityId:'56382'} and save raw JSON"
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: unknown_check_in_browser",
+  "discussion_review_summary": "155 members legacy (connector members tool returns 0). 1 new join in the legacy list: Sadia Drame (id 1075, joined 2026-12-13 7:44 AM ET); not welcomed per Ayman's 28 Oct lock (already received the 8 Aug welcome DM; never a second welcome). Discussion check: in the last 36h, posts were Hub Bot's 12 Dec AI-news and Ayman's GenLocalSite chatbot-gap post; 1 comment (Kerstin Frashier: 'Welcome, Tony.'); nothing for Hub Ops to act on. Overview: 20 active members last 7 days, 11 posts and 2 comments last 7 days, 0 pending, 0 banned. AI-news published with generate_image cover (Google Search Live visual answers) https://community.hubactually.com/c1f910f6-8c98-4599-830b-baa1cecf5034, archived to Drive grokimage as 2026-12-13_google-search-live-visual-answers.jpg. Not Saturday: no digest.",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
