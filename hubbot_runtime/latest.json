@@ -1,15 +1,13 @@
 {
-  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-13_hubbot_run.json",
-  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-13_hubbot_run.json",
-  "run_completed_at_et": "2026-12-13T09:03:06-05:00",
-  "status": "complete",
-  "new_members_found": [
-    "Sadia Drame"
-  ],
+  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-14_hubbot_run.json",
+  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-14_hubbot_run.json",
+  "run_completed_at_et": "2026-12-14T09:02:19-05:00",
+  "status": "in_progress",
+  "new_members_found": [],
   "welcomes_posted": [],
-  "ai_news_post_url": "https://community.hubactually.com/c1f910f6-8c98-4599-830b-baa1cecf5034",
-  "ai_news_publish_status": "published",
+  "ai_news_post_url": null,
+  "ai_news_publish_status": "pending",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "completed_via_repo_fallback",
-  "owner_alert_status": "sent_via_brevo"
+  "dashboard_update_status": "pending",
+  "owner_alert_status": "not_required"
 }
