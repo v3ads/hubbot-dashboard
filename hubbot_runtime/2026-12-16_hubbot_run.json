@@ -2,29 +2,36 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-16T09:02:49-05:00",
-  "run_completed_at_et": "2026-12-16T09:02:53-05:00",
+  "run_completed_at_et": "2026-12-16T09:04:58-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 157 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-16",
   "new_members_found": [],
-  "welcomes_posted": [],
+  "welcomes_posted": [
+    {
+      "member_id": "128134",
+      "name": "Johan De Brauwer",
+      "status": "welcomed_dm+post"
+    }
+  ],
   "comments_added": [],
   "flagged_items": [],
-  "ai_news_title": null,
-  "ai_news_source_url": null,
-  "ai_news_post_url": null,
-  "ai_news_publish_status": "pending",
-  "image_concept": null,
-  "image_status": "pending",
+  "ai_news_title": "Claude can now build you a custom Home Screen widget, just by asking",
+  "ai_news_source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "ai_news_post_url": "https://community.hubactually.com/129230fe-ca0c-4098-b634-732f4c6164bd",
+  "ai_news_publish_status": "published",
+  "image_concept": "Story-specific GenerateImage scene: a florist at her shop counter holds up a phone whose Home Screen shows three custom glowing widget tiles (order box, delivery pin, weather) while a translucent speech swirl flows from her hand to the phone, suggesting she described the widget and it assembled itself; tulips and eucalyptus, kraft paper, warm peach and sage with teal; no text or logos.",
+  "image_status": "uploaded",
   "pre_publish_checks": {
-    "image_generated": "pending",
-    "image_attached": "pending",
-    "clickable_link": "pending",
-    "channel_and_author": "pending"
+    "image_generated": "pass",
+    "image_attached": "pass",
+    "clickable_link": "pass",
+    "channel_and_author": "pass",
+    "post_publish_verified_headless": "pass"
   },
   "owner_alert_status": "not_required",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "pending",
+  "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [],
   "member_review_dualrun": {
@@ -79,5 +86,11 @@
   },
   "already_welcomed": [],
   "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
-  "status": "in_progress"
+  "status": "complete",
+  "image_verified_on_live_post": true,
+  "image_source": "generate_image",
+  "image_path": "/workspace/hubbot_runtime/images/2026-12-16_ai_news_claude_widgets.jpg",
+  "image_sha256": "24252c6d9d2c621d3fdb287fdc251c3755941b4f6c04acdc184d0a8087aca6c0",
+  "image_distinct_check": "pass",
+  "owner_alert_required": false
 }
