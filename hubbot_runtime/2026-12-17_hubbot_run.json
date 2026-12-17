@@ -1,29 +1,12 @@
 {
   "agent_name": "HubBot",
   "agent_version": "v3",
-  "run_started_at_et": "2026-12-17T09:04:33-05:00",
-  "run_completed_at_et": "2026-12-17T09:04:37-05:00",
+  "run_started_at_et": "2026-12-17T09:05:11-05:00",
+  "run_completed_at_et": "2026-12-17T09:05:15-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
-  "community_access_result": "OK — 159 members total, 2 genuinely new, 0 already-welcomed (skipped) since 2026-12-16",
-  "new_members_found": [
-    {
-      "id": "144650",
-      "name": "Sam Carter",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-17T02:07:31.956Z",
-      "lastActivity": "2026-12-17T02:08:14.950Z"
-    },
-    {
-      "id": "144649",
-      "name": "Alex Morgan",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-17T02:05:12.888Z",
-      "lastActivity": "2026-12-17T02:22:17.271Z"
-    }
-  ],
+  "community_access_result": "OK — 159 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-17",
+  "new_members_found": [],
   "welcomes_posted": [],
   "comments_added": [],
   "flagged_items": [],
@@ -48,14 +31,53 @@
     "status": "dual_run_ended",
     "until": "2026-11-04",
     "genesis_community_members": {
-      "status": "connector_snapshot_missing"
+      "status": "ok",
+      "total": 159,
+      "names": [
+        "Sam Carter",
+        "Alex Morgan",
+        "Johan De Brauwer",
+        "Ayman Shalaby",
+        "Sadia Drame",
+        "Tony Y",
+        "Sadia",
+        "Gary Anderson",
+        "Ian Gyan",
+        "Renata Harris",
+        "Gerald Gabardi | HubArchitect™",
+        "Gaurav Verma",
+        "Trin Rios",
+        "rufus trotman",
+        "Dominik Kowalski",
+        "Sherry Douglas",
+        "Yuraandar Palani",
+        "James Vorwerk",
+        "Pete Dyck",
+        "Robert Phillips"
+      ],
+      "usable": true
     }
   },
   "community_stats": {
-    "status": "connector_snapshot_missing",
-    "action": "agent: call genesis_community_overview {communityId:'56382'} and save raw JSON"
+    "status": "ok",
+    "source": "user-estage-api genesis_community_overview",
+    "members": 159,
+    "activeMembers": {
+      "last7Days": 23,
+      "last30Days": 41
+    },
+    "posts": {
+      "last7Days": 12,
+      "last30Days": 38
+    },
+    "comments": {
+      "last7Days": 2,
+      "last30Days": 6
+    },
+    "pendingRequests": 0,
+    "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: unknown_check_in_browser",
+  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
   "status": "in_progress"
 }
