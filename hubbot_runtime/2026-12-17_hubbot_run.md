@@ -1,15 +1,13 @@
 # HubBot Run — 2026-12-17
 
-- **Started:** 2026-12-17T09:04:33-05:00
-- **Completed:** 2026-12-17T09:04:37-05:00
+- **Started:** 2026-12-17T09:05:11-05:00
+- **Completed:** 2026-12-17T09:05:15-05:00
 - **Status:** in_progress
 
 ## Community Access
-- OK — 159 members total, 2 genuinely new, 0 already-welcomed (skipped) since 2026-12-16
+- OK — 159 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-17
 
-## New Members (2)
-- Sam Carter
-- Alex Morgan
+## New Members (0)
 
 ## Welcomes Posted (0)
 
