@@ -1,7 +1,7 @@
 # HubBot Run — 2026-12-17
 
 - **Started:** 2026-12-17T09:05:11-05:00
-- **Completed:** 2026-12-17T09:06:29-05:00
+- **Completed:** 2026-12-17T09:06:56-05:00
 - **Status:** complete
 
 ## Community Access
@@ -34,6 +34,8 @@
 
 ## Blockers (0)
 
-## Flagged Items (0)
+## Flagged Items (1)
+- 2 joins since 2026-12-16 9:05 AM ET look like Ayman's own Apple-review test accounts, not welcomed: Sam Carter (id 144650, vipaymanshalaby+applerecording@gmail.com) and Alex Morgan (id 144649, vipaymanshalaby+applereview@gmail.com).
 
 ## Recommended Next Actions
+- Ayman: confirm whether the two vipaymanshalaby+apple* test accounts should be added to the welcome skip-list.
