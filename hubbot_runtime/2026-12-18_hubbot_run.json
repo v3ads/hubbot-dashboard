@@ -1,0 +1,85 @@
+{
+  "agent_name": "HubBot",
+  "agent_version": "v3",
+  "run_started_at_et": "2026-12-18T09:09:34-05:00",
+  "run_completed_at_et": "2026-12-18T09:09:39-05:00",
+  "schedule_name": "HubActually daily community admin",
+  "schedule_cron": "0 0 9 * * *",
+  "community_access_result": "OK — 164 members total, 5 genuinely new, 0 already-welcomed (skipped) since 2026-12-17",
+  "new_members_found": [
+    {
+      "id": "615",
+      "name": "Himanshu Gehlot",
+      "role": "member",
+      "approved": true,
+      "timestamp": "2026-12-18T04:04:58.089Z",
+      "lastActivity": "2026-12-18T04:04:58.463Z"
+    },
+    {
+      "id": "4152",
+      "name": "MURRIET ALLEN",
+      "role": "member",
+      "approved": true,
+      "timestamp": "2026-12-18T03:01:45.528Z",
+      "lastActivity": null
+    },
+    {
+      "id": "144788",
+      "name": "Anna Mal",
+      "role": "member",
+      "approved": true,
+      "timestamp": "2026-12-17T22:12:25.885Z",
+      "lastActivity": "2026-12-17T22:24:57.643Z"
+    },
+    {
+      "id": "4269",
+      "name": "Elan Gepner-Dales",
+      "role": "member",
+      "approved": true,
+      "timestamp": "2026-12-17T20:02:58.730Z",
+      "lastActivity": "2026-12-17T20:02:58.849Z"
+    },
+    {
+      "id": "1610",
+      "name": "VADIM MOLCHANOV",
+      "role": "member",
+      "approved": true,
+      "timestamp": "2026-12-17T17:23:57.026Z",
+      "lastActivity": "2026-12-17T23:40:03.402Z"
+    }
+  ],
+  "welcomes_posted": [],
+  "comments_added": [],
+  "flagged_items": [],
+  "ai_news_title": null,
+  "ai_news_source_url": null,
+  "ai_news_post_url": null,
+  "ai_news_publish_status": "pending",
+  "image_concept": null,
+  "image_status": "pending",
+  "pre_publish_checks": {
+    "image_generated": "pending",
+    "image_attached": "pending",
+    "clickable_link": "pending",
+    "channel_and_author": "pending"
+  },
+  "owner_alert_status": "not_required",
+  "saturday_digest_status": "not_saturday",
+  "dashboard_update_status": "pending",
+  "blockers": [],
+  "recommended_next_actions": [],
+  "member_review_dualrun": {
+    "status": "dual_run_ended",
+    "until": "2026-11-04",
+    "genesis_community_members": {
+      "status": "connector_snapshot_missing"
+    }
+  },
+  "community_stats": {
+    "status": "connector_snapshot_missing",
+    "action": "agent: call genesis_community_overview {communityId:'56382'} and save raw JSON"
+  },
+  "already_welcomed": [],
+  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: unknown_check_in_browser",
+  "status": "in_progress"
+}
