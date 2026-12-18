@@ -2,29 +2,56 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-18T09:10:01-05:00",
-  "run_completed_at_et": "2026-12-18T09:10:05-05:00",
+  "run_completed_at_et": "2026-12-18T09:12:41-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 164 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-18",
   "new_members_found": [],
-  "welcomes_posted": [],
+  "welcomes_posted": [
+    {
+      "member_id": "615",
+      "name": "Himanshu Gehlot",
+      "status": "public_post_live_dm_in_progress"
+    },
+    {
+      "member_id": "4152",
+      "name": "MURRIET ALLEN",
+      "status": "public_post_live_dm_in_progress"
+    },
+    {
+      "member_id": "144788",
+      "name": "Anna Mal",
+      "status": "public_post_live_dm_in_progress"
+    },
+    {
+      "member_id": "4269",
+      "name": "Elan Gepner-Dales",
+      "status": "public_post_live_dm_in_progress"
+    },
+    {
+      "member_id": "1610",
+      "name": "VADIM MOLCHANOV",
+      "status": "public_post_live_dm_in_progress"
+    }
+  ],
   "comments_added": [],
   "flagged_items": [],
-  "ai_news_title": null,
-  "ai_news_source_url": null,
-  "ai_news_post_url": null,
-  "ai_news_publish_status": "pending",
-  "image_concept": null,
-  "image_status": "pending",
+  "ai_news_title": "Claude for Outlook is now out of beta on all paid plans, plus upgrades for Word and PowerPoint",
+  "ai_news_source_url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+  "ai_news_post_url": "https://community.hubactually.com/95cde0f2-aa45-4954-899e-80315a10ed15",
+  "ai_news_publish_status": "published",
+  "image_concept": "Editorial 3D illustration of a sunlit desk laptop sorting glowing email envelopes alongside floating document redline pages and fanned presentation slides guided by a warm amber AI orb",
+  "image_status": "uploaded",
   "pre_publish_checks": {
-    "image_generated": "pending",
-    "image_attached": "pending",
-    "clickable_link": "pending",
-    "channel_and_author": "pending"
+    "image_generated": "pass",
+    "image_attached": "pass",
+    "clickable_link": "pass",
+    "channel_and_author": "pass",
+    "post_publish_verified_headless": "pass"
   },
   "owner_alert_status": "not_required",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "pending",
+  "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [],
   "member_review_dualrun": {
@@ -79,5 +106,11 @@
   },
   "already_welcomed": [],
   "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
-  "status": "in_progress"
+  "status": "complete",
+  "image_verified_on_live_post": true,
+  "image_source": "generate_image",
+  "image_path": "/workspace/hubbot_runtime/images/2026-12-18_ai_news_claude_outlook_m365.jpg",
+  "image_sha256": "eef6ad67759bde62e50750ca4d6eeb61682c89ccf73b9ef07d0369ab0cb0c12c",
+  "image_distinct_check": "pass",
+  "owner_alert_required": false
 }
