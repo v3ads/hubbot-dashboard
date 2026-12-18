@@ -1,13 +1,19 @@
 {
-  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-17_hubbot_run.json",
-  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-17_hubbot_run.json",
-  "run_completed_at_et": "2026-12-17T09:06:56-05:00",
-  "status": "complete",
-  "new_members_found": [],
+  "latest_file": "/workspace/hubbot_runtime/ledger/2026-12-18_hubbot_run.json",
+  "run_file": "/workspace/hubbot_runtime/ledger/2026-12-18_hubbot_run.json",
+  "run_completed_at_et": "2026-12-18T09:09:39-05:00",
+  "status": "in_progress",
+  "new_members_found": [
+    "Himanshu Gehlot",
+    "MURRIET ALLEN",
+    "Anna Mal",
+    "Elan Gepner-Dales",
+    "VADIM MOLCHANOV"
+  ],
   "welcomes_posted": [],
-  "ai_news_post_url": "https://community.hubactually.com/bfaaa950-fb12-4ba3-b96e-4bf9fd5e9ec9",
-  "ai_news_publish_status": "published",
+  "ai_news_post_url": null,
+  "ai_news_publish_status": "pending",
   "saturday_digest_status": "not_saturday",
-  "dashboard_update_status": "completed_via_repo_fallback",
+  "dashboard_update_status": "pending",
   "owner_alert_status": "not_required"
 }
