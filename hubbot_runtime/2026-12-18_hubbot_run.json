@@ -1,53 +1,12 @@
 {
   "agent_name": "HubBot",
   "agent_version": "v3",
-  "run_started_at_et": "2026-12-18T09:09:34-05:00",
-  "run_completed_at_et": "2026-12-18T09:09:39-05:00",
+  "run_started_at_et": "2026-12-18T09:10:01-05:00",
+  "run_completed_at_et": "2026-12-18T09:10:05-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
-  "community_access_result": "OK — 164 members total, 5 genuinely new, 0 already-welcomed (skipped) since 2026-12-17",
-  "new_members_found": [
-    {
-      "id": "615",
-      "name": "Himanshu Gehlot",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-18T04:04:58.089Z",
-      "lastActivity": "2026-12-18T04:04:58.463Z"
-    },
-    {
-      "id": "4152",
-      "name": "MURRIET ALLEN",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-18T03:01:45.528Z",
-      "lastActivity": null
-    },
-    {
-      "id": "144788",
-      "name": "Anna Mal",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-17T22:12:25.885Z",
-      "lastActivity": "2026-12-17T22:24:57.643Z"
-    },
-    {
-      "id": "4269",
-      "name": "Elan Gepner-Dales",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-17T20:02:58.730Z",
-      "lastActivity": "2026-12-17T20:02:58.849Z"
-    },
-    {
-      "id": "1610",
-      "name": "VADIM MOLCHANOV",
-      "role": "member",
-      "approved": true,
-      "timestamp": "2026-12-17T17:23:57.026Z",
-      "lastActivity": "2026-12-17T23:40:03.402Z"
-    }
-  ],
+  "community_access_result": "OK — 164 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-18",
+  "new_members_found": [],
   "welcomes_posted": [],
   "comments_added": [],
   "flagged_items": [],
@@ -72,14 +31,53 @@
     "status": "dual_run_ended",
     "until": "2026-11-04",
     "genesis_community_members": {
-      "status": "connector_snapshot_missing"
+      "status": "ok",
+      "total": 164,
+      "names": [
+        "Himanshu Gehlot",
+        "MURRIET ALLEN",
+        "Anna Mal",
+        "Elan Gepner-Dales",
+        "VADIM MOLCHANOV",
+        "Sam Carter",
+        "Alex Morgan",
+        "Johan De Brauwer",
+        "Ayman Shalaby",
+        "Sadia Drame",
+        "Tony Y",
+        "Sadia",
+        "Gary Anderson",
+        "Ian Gyan",
+        "Renata Harris",
+        "Gerald Gabardi | HubArchitect™",
+        "Gaurav Verma",
+        "Trin Rios",
+        "rufus trotman",
+        "Dominik Kowalski"
+      ],
+      "usable": true
     }
   },
   "community_stats": {
-    "status": "connector_snapshot_missing",
-    "action": "agent: call genesis_community_overview {communityId:'56382'} and save raw JSON"
+    "status": "ok",
+    "source": "user-estage-api genesis_community_overview",
+    "members": 164,
+    "activeMembers": {
+      "last7Days": 35,
+      "last30Days": 48
+    },
+    "posts": {
+      "last7Days": 13,
+      "last30Days": 41
+    },
+    "comments": {
+      "last7Days": 4,
+      "last30Days": 8
+    },
+    "pendingRequests": 0,
+    "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: unknown_check_in_browser",
+  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
   "status": "in_progress"
 }
