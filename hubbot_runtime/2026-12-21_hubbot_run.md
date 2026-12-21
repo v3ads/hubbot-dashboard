@@ -1,15 +1,13 @@
 # HubBot Run — 2026-12-21
 
-- **Started:** 2026-12-21T09:06:03-05:00
-- **Completed:** 2026-12-21T09:06:07-05:00
+- **Started:** 2026-12-21T09:06:40-05:00
+- **Completed:** 2026-12-21T09:06:44-05:00
 - **Status:** in_progress
 
 ## Community Access
-- OK — 166 members total, 2 genuinely new, 0 already-welcomed (skipped) since 2026-12-20
+- OK — 166 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-21
 
-## New Members (2)
-- Srikanth R.
-- Paul Hanson
+## New Members (0)
 
 ## Welcomes Posted (0)
 
