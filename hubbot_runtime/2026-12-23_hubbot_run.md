@@ -1,8 +1,8 @@
 # HubBot Run — 2026-12-23
 
 - **Started:** 2026-12-23T09:08:40-05:00
-- **Completed:** 2026-12-23T09:08:45-05:00
-- **Status:** in_progress
+- **Completed:** 2026-12-23T09:10:56-05:00
+- **Status:** complete
 
 ## Community Access
 - OK — 167 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-23
@@ -12,18 +12,19 @@
 ## Welcomes Posted (0)
 
 ## AI-news Post
-- **Title:** None
-- **Status:** pending
-- **URL:** None
-- **Source:** None
-- **Image concept:** None
-- **Image status:** pending
+- **Title:** OpenAI, Anthropic, and Meta push AI into its voice era with hands-free desktop and workflow tools
+- **Status:** published
+- **URL:** https://community.hubactually.com/797eb32f-7506-47dc-b3ea-79d86bc11d0e
+- **Source:** https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
+- **Image concept:** Solo entrepreneur at a sunlit oak desk speaking hands-free into a glowing gold-and-cyan soundwave ribbon that flows into a monitor and fans out into floating glass panels for slides, spreadsheets, and documents
+- **Image status:** uploaded
 
 ## Pre-publish Checks
-- image_generated: pending
-- image_attached: pending
-- clickable_link: pending
-- channel_and_author: pending
+- image_generated: pass
+- image_attached: pass
+- clickable_link: pass
+- channel_and_author: pass
+- post_publish_verified_headless: pass
 
 ## Owner Alert
 - **Status:** not_required
