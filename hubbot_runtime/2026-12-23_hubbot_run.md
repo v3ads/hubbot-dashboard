@@ -1,14 +1,13 @@
 # HubBot Run — 2026-12-23
 
-- **Started:** 2026-12-23T09:07:53-05:00
-- **Completed:** 2026-12-23T09:07:57-05:00
+- **Started:** 2026-12-23T09:08:40-05:00
+- **Completed:** 2026-12-23T09:08:45-05:00
 - **Status:** in_progress
 
 ## Community Access
-- OK — 167 members total, 1 genuinely new, 0 already-welcomed (skipped) since 2026-12-22
+- OK — 167 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-23
 
-## New Members (1)
-- App Review
+## New Members (0)
 
 ## Welcomes Posted (0)
 
