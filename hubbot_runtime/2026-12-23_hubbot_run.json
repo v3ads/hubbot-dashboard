@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-23T09:08:40-05:00",
-  "run_completed_at_et": "2026-12-23T09:10:56-05:00",
+  "run_completed_at_et": "2026-12-23T09:11:29-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 167 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-23",
@@ -27,7 +27,9 @@
   "saturday_digest_status": "not_saturday",
   "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
-  "recommended_next_actions": [],
+  "recommended_next_actions": [
+    "Skipped App Review account (id 148106, review-56382-eoufvekxzv@appreview.estage.com) — Estage app store review account, not welcomed."
+  ],
   "member_review_dualrun": {
     "status": "dual_run_ended",
     "until": "2026-11-04",
@@ -79,7 +81,7 @@
     "bannedNow": 0
   },
   "already_welcomed": [],
-  "discussion_review_summary": "Headless check: 0 member thread(s) in last 36h, 0 needing attention — verdict: quiet_skip_browser",
+  "discussion_review_summary": "0 comments, quiet day (headless connector check; browser skipped)",
   "status": "complete",
   "image_verified_on_live_post": true,
   "image_source": "generate_image",
