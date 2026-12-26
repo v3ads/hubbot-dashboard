@@ -2,7 +2,7 @@
   "agent_name": "HubBot",
   "agent_version": "v3",
   "run_started_at_et": "2026-12-26T09:10:50-05:00",
-  "run_completed_at_et": "2026-12-26T09:12:30-05:00",
+  "run_completed_at_et": "2026-12-26T09:13:47-05:00",
   "schedule_name": "HubActually daily community admin",
   "schedule_cron": "0 0 9 * * *",
   "community_access_result": "OK — 167 members total, 0 genuinely new, 0 already-welcomed (skipped) since 2026-12-26",
@@ -24,7 +24,7 @@
     "post_publish_verified_headless": "pass"
   },
   "owner_alert_status": "not_required",
-  "saturday_digest_status": "pending",
+  "saturday_digest_status": "scheduled",
   "dashboard_update_status": "completed_via_repo_fallback",
   "blockers": [],
   "recommended_next_actions": [],
@@ -86,5 +86,10 @@
   "image_path": "/workspace/hubbot_runtime/images/2026-12-26_ai_news_apple_photos_ai_metadata.jpg",
   "image_sha256": "b2f0b334269c10eef9f1e4730359ae332b8a3b21a79784a33750ad6b8674d442",
   "image_distinct_check": "pass",
-  "owner_alert_required": false
+  "owner_alert_required": false,
+  "saturday_digest_reason": "Weekly digest scheduled through GetResponse",
+  "saturday_digest_scheduled_for_et": "2026-12-26T10:00:00-05:00",
+  "evidence": {
+    "saturday_digest_result_path": "/workspace/hubbot_runtime/ledger/20261226T091333-0500_weekly_digest_result.json"
+  }
 }
